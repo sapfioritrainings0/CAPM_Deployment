@@ -1,0 +1,5 @@
+ID,customer_ID,city,postCode,streetAddress,createdAt,createdBy,modifiedAt,modifiedBy
+29560946-ebd7-4f81-9ee1-cac429466432,Customers-12361710,city-29560946,postCode-29560946,streetAddress-29560946,2010-12-19T00:00:00.000Z,createdBy.hllde@example.org,2007-07-27T00:00:00.000Z,modifiedBy.hllde@example.com
+29560947-84cc-4245-9398-97b5a24a9563,Customers-12361710,city-29560947,postCode-29560947,streetAddress-29560947,2017-01-15T00:00:00.000Z,createdBy.hlldf@example.com,2012-09-09T00:00:00.000Z,modifiedBy.hlldf@example.com
+16486708-d591-436f-a2a9-1b6c9af969be,Customers-7855781,city-16486708,postCode-16486708,streetAddress-16486708,2007-04-09T00:00:00.000Z,createdBy.9td84@example.net,2002-08-28T00:00:00.000Z,modifiedBy.9td84@example.com
+16486709-7259-4e9b-97be-4a2c7308df73,Customers-7855781,city-16486709,postCode-16486709,streetAddress-16486709,2019-12-15T00:00:00.000Z,createdBy.9td85@example.com,2017-06-26T00:00:00.000Z,modifiedBy.9td85@example.com
